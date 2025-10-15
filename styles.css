@@ -7,3 +7,16 @@ li:active{
     background-color: blueviolet;
     font-style: italic;
 }
+li:before{
+    content:"✦";
+}
+li:hover::after{
+    content: "Vote For Me";
+    margin-left: 12px;
+    font-weight: bold;
+    color: red;
+}
+
+li:active::before{
+    content:"☃︎";
+}
