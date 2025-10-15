@@ -13,3 +13,25 @@
 
 /* Add your CSS styles below this line */
 
+.card a:hover {
+    background-color: brown;
+}
+.card a {
+    background-color: rgb(255, 0, 0);
+    padding: 5px;
+    border: 2px solid rgb(255, 0, 0);
+    border-radius: 20px;
+}
+.card p::after{
+    content: "now $29.99";
+    color: red;
+    margin-left: 5px;
+}
+.card::before {
+    content: "SALE";
+    color: white;
+    background-color: red;
+    padding: 5px;
+    border: 2px solid red;
+    border-radius: 100px;
+}
